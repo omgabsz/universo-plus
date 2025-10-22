@@ -1,0 +1,295 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #0b0b0b;
+    color: #fff;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    background: #111;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(255,255,255,0.1);
+    overflow: hidden;
+}
+
+header {
+    text-align: center;
+    background: #222;
+    color: #fff;
+    padding: 20px;
+    border-bottom: 4px solid #ffd166;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    margin: 0 10px;
+    padding: 6px 12px;
+    border-radius: 12px;
+    transition: 0.3s;
+    background-color: #111;
+}
+
+nav a:hover {
+    background: #ff77aa;
+    color: #0b0b0b;
+}
+
+main {
+    padding: 30px;
+}
+
+h1 {
+    color: #ffd166;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #66ccff;
+    margin-bottom: 15px;
+}
+
+p {
+    margin: 10px 0;
+    line-height: 1.6;
+    color: #fff;
+}
+
+.logo-index {
+    width: 100%;
+    max-width: 300px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 0 50px 20px rgba(255,255,255,0.05);
+    object-fit: contain;
+    height: auto;
+}
+
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #111;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 4px 12px rgba(102,204,255,0.2);
+    text-align: center;
+    border: 2px solid #ff77aa;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    border-color: #66ccff;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    transition: transform 0.3s ease;
+}
+
+.card img:hover {
+    transform: scale(1.05);
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #ffd166;
+    font-weight: bold;
+}
+
+.card a:hover {
+    color: #ff77aa;
+    text-decoration: underline;
+}
+
+.pesquisa-section {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.pesquisa-section input {
+    width: 50%;
+    padding: 10px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    background: #222;
+    color: #fff;
+    font-size: 1rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    background: #111;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(255,255,255,0.1);
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #333;
+}
+
+th {
+    background: #ff77aa;
+    color: #0b0b0b;
+    font-weight: bold;
+}
+
+tr:hover {
+    background: rgba(255,255,255,0.05);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: bold;
+    color: #ffd166;
+}
+
+input, select, textarea {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    background: #222;
+    color: #fff;
+}
+
+input:focus, textarea:focus {
+    border: 2px solid #66ccff;
+}
+
+button {
+    background: #ff77aa;
+    color: #0b0b0b;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #66ccff;
+    color: #0b0b0b;
+}
+
+footer {
+    text-align: center;
+    background: #222;
+    padding: 15px;
+    color: #fff;
+    border-top: 4px solid #ffd166;
+}
+
+.rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    gap: 5px;
+    margin: 10px 0 20px;
+}
+
+.rating input {
+    display: none;
+}
+
+.rating label {
+    font-size: 2rem;
+    color: #444;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.rating input:checked ~ label {
+    color: #ffd166;
+}
+
+.rating label:hover,
+.rating label:hover ~ label {
+    color: #ff77aa;
+}
+
+.conteudo {
+    background: #111;
+    border: 2px solid #66ccff;
+    border-radius: 15px;
+    padding: 20px;
+    margin-top: 30px;
+    box-shadow: 0 4px 15px rgba(102,204,255,0.2);
+    text-align: left;
+}
+
+.conteudo h2 {
+    color: #ffd166;
+    margin-bottom: 15px;
+}
+
+.conteudo p {
+    margin: 8px 0;
+    font-size: 1rem;
+    color: #fff;
+}
+
+.conteudo a {
+    color: #ff77aa;
+    text-decoration: none;
+}
+
+.conteudo a:hover {
+    color: #66ccff;
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 20px;
+    }
+
+    nav a {
+        display: block;
+        margin: 8px 0;
+    }
+
+    main img {
+        border-radius: 8px;
+    }
+
+    .pesquisa-section input {
+        width: 90%;
+    }
+
+    .cards-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AVALIACOES</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="atualizarHora(); carregarAvaliacoes();">
+
+<div class="container">
+  <header>
+    <h1>Avaliacoes</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="login.html">Login</a>
+      <a href="recomendacao.html">Recomendacoes</a>
+      <a href="avaliacao.html">Avaliacoes</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <table id="tabela-avaliacoes">
+        <thead>
+          <tr>
+            <th>Título</th>
+            <th>Data/Hora</th>
+            <th>Estrelas</th>
+            <th>Nota</th>
+            <th>Usuário</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+    <br>
+    <br>
+    <section>
+      <h2>Adicionar Avaliação</h2>
+      <form id="form-avaliacao" onsubmit="adicionarAvaliacao(); return false;">
+        <label for="serie">Série/Filme:</label>
+        <input type="text" id="serie" required>
+        <label for="data-assistiu">Data/Hora:</label>
+        <input type="datetime-local" id="data-assistiu" required>
+        <label for="nota">Nota (0 a 5):</label>
+        <input type="number" id="nota" min="0" max="5" required>
+        <label>Avaliação:</label>
+        <div class="rating">
+          <input type="radio" id="star5" name="rating" value="5"><label for="star5">★</label>
+          <input type="radio" id="star4" name="rating" value="4"><label for="star4">★</label>
+          <input type="radio" id="star3" name="rating" value="3"><label for="star3">★</label>
+          <input type="radio" id="star2" name="rating" value="2"><label for="star2">★</label>
+          <input type="radio" id="star1" name="rating" value="1"><label for="star1">★</label>
+        </div>
+        <button type="submit">Enviar Avaliação</button>
+      </form>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span id="hora-atual"></span><br>
+  feito pelo maior fã de Steven Universe, o proprio <b>@omgabsz</b>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

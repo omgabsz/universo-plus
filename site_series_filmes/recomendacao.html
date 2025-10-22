@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RECOMENDACOES</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="atualizarHora()">
+
+<div class="container">
+  <header>
+    <h1>Recomendacoes</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="login.html">Login</a>
+      <a href="recomendacao.html">Recomendacoes</a>
+      <a href="avaliacao.html">Avaliacoes</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="pesquisa-section">
+      <input type="text" id="pesquisa" placeholder="Pesquisar séries..." oninput="pesquisarRecomendacao()">
+    </section>
+
+    <section class="cards-container">
+      <div class="card">
+        <img src="img/su-serie.jpeg" alt="Steven Universo serie">
+        <h2>Steven Universe (Serie)</h2>
+        <p>O inicio de tudo - Steven descobre seus poderes e o legado das Crystal Gems.</p>
+        <a href="#" target="_blank">Ver trailer</a>
+      </div>
+
+      <div class="card">
+        <img src="img/su-movie.jpeg" alt="Steven Universe: The movie">
+        <h2>Steven Universe: The movie</h2>
+        <p>Uma aventura musical com uma nova inimiga e um tema sobre crescimento e mudança.</p>
+        <a href="#" target="_blank">Ver trailer</a>
+      </div>
+
+      <div class="card">
+        <img src="img/su-future.jpeg" alt="Steven Universe Future">
+        <h2>Steven Universe Future</h2>
+        <p>Steven tenta encontrar seu lugar no mundo apos salvar o universo.</p>
+        <a href="#" target="_blank">Ver trailer</a>
+      </div>
+
+      <div class="card">
+        <img src="img/su-lars.jpeg" alt="Lars of the Stars">
+        <h2>Lars of the Stars</h2>
+        <p>Um spin-off mostrando Lars como capitao de uma nave no espaco.</p>
+        <i>Em breve...</i>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span id="hora-atual"></span><br>
+  feito pelo maior fã de Steven Universe, o proprio <b>@omgabsz</b>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
